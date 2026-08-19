@@ -1,7 +1,44 @@
+# --- Secrets & credentials ---
 backend/.env
 *.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
+*secret*
+*token*
+*credential*
+*password*
+*.htpasswd
+
+# --- Python ---
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 .venv/
+venv/
+*.egg-info/
+.eggs/
+
+# --- Node / Frontend ---
 node_modules/
 dist/
+.cache/
+*.local
+
+# --- Logs & runtime ---
+*.log
+logs/
+*.pid
+
+# --- OS & editor ---
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
